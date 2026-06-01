@@ -1,0 +1,12 @@
+@import url("css/base.css");
+@import url("css/buttons.css");
+@import url("css/skeleton.css");
+@import url("css/layout.css");
+@import url("css/variables.css");
+@import url("css/shortcodes.css");
+@import url("css/animations.css");
+@import url("css/font-awesome.css");
+@import url("css/fonts.css");
+
+/* If you want to add your own css code, please do it in css/custom.css */
+@import url("css/custom.css");

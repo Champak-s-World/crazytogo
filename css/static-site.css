@@ -1,0 +1,7 @@
+
+/* Static replacement improvements */
+#menu .menu a[href=""], #menu .menu a:not([href]) { cursor: default; }
+.static-form-note{margin:12px 0;padding:10px;border:1px solid #9cc5ff;background:#eef6ff;border-radius:6px;color:#234;line-height:1.45}
+.ctg-static-ribbon{background:#083d77;color:#fff;font:14px/1.4 Arial,sans-serif;padding:8px 12px;text-align:center}
+.ctg-static-ribbon a{color:#fff;text-decoration:underline}
+@media(max-width:760px){#menu ul.menu li ul{position:static!important;display:none}#menu ul.menu li:hover>ul,#menu ul.menu li:focus-within>ul{display:block}.addons,#logoRight{float:none!important}.slides_container img{max-width:100%;height:auto}}

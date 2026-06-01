@@ -1,0 +1,72 @@
+/*! http://responsiveslides.com v1.32 by @viljamis */
+
+.rslides {
+  position: relative;
+  list-style: none;
+  overflow: hidden;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  }
+
+.rslides li {
+  position: absolute;
+  display: none;
+  width: 100%;
+  left: 0;
+  top: 0;
+  }
+
+.rslides li:first-child {
+  position: relative;
+  display: block;
+  float: left;
+  }
+
+.rslides img {
+  display: block;
+  height: auto;
+  float: left;
+  width: 100%;
+  border: 0;
+  }
+  
+  
+.rslides_tabs {
+  list-style: none;
+  padding: 10px;
+  position:absolute;
+  right:0;
+  bottom:4px;
+}
+
+.rslides_tabs li {
+  display: inline;
+  float: none;
+  margin-right: 1px;
+}
+
+.rslides_tabs a {
+  width: auto;
+  line-height: 20px;
+  padding: 3px 8px;
+  height: auto;
+  background: rgba(0,0,0,0.8);
+  display: inline;
+}
+
+.rslides_tabs a:hover {
+  border: 0;
+  text-decoration:none;
+  color:#fff;
+}
+
+.rslides_tabs li:first-child {
+  margin-left: 0;
+}
+
+.rslides_tabs .rslides_here a {
+  background: rgba(0,0,0,1);
+  color: #fff;
+  font-weight: bold;
+}
